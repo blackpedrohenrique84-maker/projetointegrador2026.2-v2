@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f3">
+  <meta name="description" content="Recupere o acesso à sua conta do Assistente de Plantas com IA.">
+  <title>Recuperar senha · Assistente de Plantas com IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./recuperar-senha.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./config.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body class="recovery-page">
+  <main id="recovery-page" class="recovery-shell">
+    <section class="recovery-card" aria-labelledby="recovery-title">
+      <a class="recovery-brand" href="./index.html"><span class="recovery-mark" aria-hidden="true">🌱</span><span data-brand>Assistente de Plantas com IA</span></a>
+      <div class="recovery-heading">
+        <span class="eyebrow">ACESSO À SUA CONTA</span>
+        <h1 id="recovery-title">Esqueceu sua senha?</h1>
+        <p id="recovery-subtitle">Informe seu e-mail e enviaremos um link para criar uma nova senha.</p>
+      </div>
+      <form id="forgot-password-form">
+        <label class="field" for="email"><span>E-mail</span><input id="email" type="email" autocomplete="email" placeholder="voce@email.com" required></label>
+        <button id="forgot-password-submit" class="button button-primary full-width" type="submit">Enviar instruções <span aria-hidden="true">↗</span></button>
+      </form>
+      <form id="update-password-form" hidden>
+        <label class="field" for="new-password"><span>Nova senha</span><input id="new-password" type="password" autocomplete="new-password" minlength="8" placeholder="Mínimo de 8 caracteres" required></label>
+        <label class="field" for="confirm-password"><span>Confirme a nova senha</span><input id="confirm-password" type="password" autocomplete="new-password" minlength="8" placeholder="Digite a senha novamente" required></label>
+        <button id="update-password-submit" class="button button-primary full-width" type="submit">Salvar nova senha <span aria-hidden="true">↗</span></button>
+      </form>
+      <p id="recovery-message" class="recovery-message" role="status" aria-live="polite"></p>
+      <a class="recovery-back" href="./index.html">Voltar para entrar</a>
+    </section>
+  </main>
+</body>
+</html>
